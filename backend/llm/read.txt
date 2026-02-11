@@ -1,0 +1,54 @@
+# Environment Configuration for Groq API
+# Add this to your .env file in Django project root
+
+# ==========================================
+# Groq API Configuration (FREE)
+# ==========================================
+
+# 1. Sign up at: https://console.groq.com
+# 2. Create a new API key
+# 3. Paste it below
+
+GROQ_API_KEY=your_groq_api_key_here
+
+# ==========================================
+# Groq Free Tier Limits
+# ==========================================
+# Model: llama3-8b-8192
+# Limits: 
+# - 30 requests per minute
+# - 6,000 tokens per minute
+# - Very fast inference (~250 tokens/second)
+# 
+# This is enough for:
+# - ~900 AI suggestion requests per hour
+# - Multiple concurrent users
+# ==========================================
+
+# ==========================================
+# Quick Setup Guide
+# ==========================================
+# 1. Visit https://console.groq.com
+# 2. Sign in/Sign up (free)
+# 3. Go to API Keys section
+# 4. Click "Create API Key"
+# 5. Copy the key (starts with "gsk_...")
+# 6. Replace "your_groq_api_key_here" above
+# 7. Restart your Django server
+# ==========================================
+
+# ==========================================
+# Testing Your Setup
+# ==========================================
+# Run this in terminal to test your API key:
+#
+# curl -X POST https://api.groq.com/openai/v1/chat/completions \
+#   -H "Authorization: Bearer api key" \
+#   -H "Content-Type: application/json" \
+#   -d '{
+#     "model": "llama-3.1-8b-instant",
+#     "messages": [{"role": "user", "content": "Hello"}]
+#   }'
+#
+# If successful, you'll get a JSON response with AI-generated text
+# ==========================================

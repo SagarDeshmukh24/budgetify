@@ -1,0 +1,16 @@
+
+
+sudo apt update
+sudo apt install nodejs -y
+sudo apt install npm -y
+
+node -v
+npm -v
+
+curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+sudo npm install -g @angular/cli18
+ng v
+
+ng new myproject => for creating project
+ng serve
+npx ng g c login => for creating new component
